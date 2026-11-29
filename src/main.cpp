@@ -11,11 +11,12 @@
 #include "attractors/thomas.hpp"
 #include "attractors/chenlee.hpp"
 #include "attractors/arneodo.hpp"
+#include "attractors/fourwing.hpp"
 #include <vector>
 
 using namespace std;
 
-const size_t MAX_PARTICLES = 10000;
+const size_t MAX_PARTICLES = 20000;
 const size_t TRAIL_LENGTH = 24;
 const size_t TRAIL_PARTICLE_STRIDE = 4;
 const int STEPS_PER_FRAME = 1;
@@ -143,9 +144,9 @@ int main()
     attractors.push_back(make_unique<Thomas>());
     attractors.push_back(make_unique<Chenlee>());
     attractors.push_back(make_unique<Arneodo>());
+    attractors.push_back(make_unique<FourWing>());
     
     cout << "Successfully Loaded Chaotic Systems" <<endl;
-
 
     std::vector<Vec3> particles;
     particles.reserve(MAX_PARTICLES);

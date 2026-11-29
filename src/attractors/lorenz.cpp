@@ -19,7 +19,7 @@ Vec3 Lorenz::derivative(const Vec3 &currentPosition) const
 
 Vec3 Lorenz::getCameraPosition() const
 {
-    return Vec3(15.0, 15.0, 15.0);
+    return Vec3(25.0, 25.0, 25.0);
 }
 
 Vec3 Lorenz::getCameraTarget() const
