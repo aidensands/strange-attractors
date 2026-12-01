@@ -39,3 +39,8 @@ float Chua::getParticleSize() const
 {
     return 0.05;
 }
+
+string Chua::getName() const
+{
+    return "Chua";
+}

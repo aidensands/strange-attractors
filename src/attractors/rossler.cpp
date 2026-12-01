@@ -29,3 +29,8 @@ float Rossler::getParticleSize() const
 {
     return 0.05;
 }
+
+string Rossler::getName() const
+{
+    return "Rossler";
+}

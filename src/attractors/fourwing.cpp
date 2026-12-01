@@ -28,3 +28,8 @@ float FourWing::getParticleSize() const
 {
     return 0.05;
 }
+
+string FourWing::getName() const
+{
+    return "Four-Wing";
+}

@@ -20,6 +20,7 @@ public:
     Vec3 getCameraPosition() const override;
     Vec3 getCameraTarget() const override;
     float getParticleSize() const override;
+    string getName() const override;
 
 private:
 

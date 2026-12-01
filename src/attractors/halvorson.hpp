@@ -18,6 +18,7 @@ class Halvorson : public Attractor
         virtual Vec3 getCameraPosition() const override;
         virtual Vec3 getCameraTarget() const override;
         virtual float getParticleSize() const override;
+        virtual string getName() const override;
 
     private:
         float a;

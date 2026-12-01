@@ -31,3 +31,8 @@ float Lorenz::getParticleSize() const
 {
     return 0.20f;
 }
+
+string Lorenz::getName() const
+{
+    return "Lorenz";
+}

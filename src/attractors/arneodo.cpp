@@ -29,3 +29,8 @@ float Arneodo::getParticleSize() const
 {
     return 0.15;
 }
+
+string Arneodo::getName() const
+{
+    return "Arneodo";
+}

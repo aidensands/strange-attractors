@@ -31,3 +31,8 @@ float Thomas::getParticleSize() const
 {
     return 0.04;
 }
+
+string Thomas::getName() const
+{
+    return "Thomas";
+}

@@ -30,3 +30,8 @@ float SprottLinz::getParticleSize() const
 {
     return 0.05;
 }
+
+string SprottLinz::getName() const
+{
+    return "Sprott-Linz A";
+}

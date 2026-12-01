@@ -30,3 +30,8 @@ float Aizawa::getParticleSize() const
 {
     return 0.01;
 }
+
+string Aizawa::getName() const
+{
+    return "Aizawa";
+}

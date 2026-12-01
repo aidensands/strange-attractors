@@ -17,6 +17,7 @@ class SprottLinz : public Attractor
         float getParticleSize() const override;
         Vec3 getCameraPosition() const override;
         Vec3 getCameraTarget() const override;
+        string getName() const override;
         
     private:
         float a;

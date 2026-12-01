@@ -28,3 +28,8 @@ float Halvorson::getParticleSize() const
 {
     return 0.1;
 }
+
+string Halvorson::getName() const
+{
+    return "Halvorson";
+}

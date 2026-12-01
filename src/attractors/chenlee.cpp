@@ -30,3 +30,8 @@ float Chenlee::getParticleSize() const
 {
     return 0.15;
 }
+
+string Chenlee::getName() const
+{
+    return "Chenlee";
+}

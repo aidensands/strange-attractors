@@ -137,7 +137,7 @@ int main()
     // Setup for loading parameters
 
     std::vector<unique_ptr<Attractor>> attractors;
-    attractors.reserve(12); 
+    attractors.reserve(13); 
     attractors.push_back(make_unique<Lorenz>());
     attractors.push_back(make_unique<Rossler>());
     attractors.push_back(make_unique<Aizawa>());
@@ -152,7 +152,7 @@ int main()
     attractors.push_back(make_unique<RabinovichFabrikant>());
     attractors.push_back(make_unique<FourWing>());
     
-    cout << "Successfully Loaded Chaotic Systems" <<endl;
+    cout << "Successfully Loaded All Chaotic Systems" <<endl;
 
     std::vector<Vec3> particles;
     particles.reserve(MAX_PARTICLES);
