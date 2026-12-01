@@ -48,8 +48,23 @@ $$\frac{dy}{dt}=z$$
 $$\frac{dz}{dt}=-ax-by-z+cx^3$$
 
 8. The Sprott B Attractor
+
+$$\frac{dx}{dt}=ayz$$
+$$\frac{dy}{dt}=x-by$$
+$$\frac{dz}{dt}=c-xy$$
+
 9. The Dadras Attractor
+
+$$\frac{dx}{dt}=y-ax+byz$$
+$$\frac{dy}{dt}=cy-xz+z$$
+$$\frac{dz}{dt}=dxy-ez$$
+
 10. The Rabinovich-Fabrikant Attractor
+
+$$\frac{dx}{dt}=y(z-1+x^2)+\gamma x$$
+$$\frac{dy}{dt}=x(3z+1-x^2)+\gamma y$$
+$$\frac{dz}{dt}=-2z(\alpha+xy)$$
+
 11. The Sprott-Linz F Attractor
 
 $$\frac{dx}{dt}=y+z$$

@@ -11,6 +11,9 @@
 #include "attractors/thomas.hpp"
 #include "attractors/chenlee.hpp"
 #include "attractors/arneodo.hpp"
+#include "attractors/sprott-b.hpp"
+#include "attractors/dadras.hpp"
+#include "attractors/rabinovich-fabrikant.hpp"
 #include "attractors/fourwing.hpp"
 #include <vector>
 
@@ -144,6 +147,9 @@ int main()
     attractors.push_back(make_unique<Thomas>());
     attractors.push_back(make_unique<Chenlee>());
     attractors.push_back(make_unique<Arneodo>());
+    attractors.push_back(make_unique<SprottB>());
+    attractors.push_back(make_unique<Dadras>());
+    attractors.push_back(make_unique<RabinovichFabrikant>());
     attractors.push_back(make_unique<FourWing>());
     
     cout << "Successfully Loaded Chaotic Systems" <<endl;
